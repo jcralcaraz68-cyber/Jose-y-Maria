@@ -719,6 +719,43 @@
       "1789742879251": "1784969723307",
       "1790350677656": "1784969804936",
       "1790535532336": "1784969858264"
+    },
+    "2026-12-10": {
+      "1783274652807": "1784969982412",
+      "1783274689711": "1784970069420",
+      "1784968776171": "1784970133516",
+      "1784968911799": "1784970174941",
+      "1784969048352": "1784970208541",
+      "1784969121884": "1784970248201",
+      "1784969184616": "1784970285032",
+      "1784969232548": "1784970344880",
+      "1784969297575": "1784970384780",
+      "1784969340689": "1785321799733",
+      "1784969419176": "1786378147995",
+      "1784969583076": "1788512907407",
+      "1784969631000": "1788512955446",
+      "1784969678636": "1788513155031",
+      "1784969723307": "1789742879251",
+      "1784969804936": "1790350677656",
+      "1784969858264": "1790535532336",
+      "1784969940140": "1783274652807",
+      "1784969982412": "1783274689711",
+      "1784970069420": "1784968776171",
+      "1784970133516": "1784968911799",
+      "1784970174941": "1784969048352",
+      "1784970208541": "1784969121884",
+      "1784970248201": "1784969184616",
+      "1784970285032": "1784969232548",
+      "1784970344880": "1784969297575",
+      "1784970384780": "1784969340689",
+      "1785321799733": "1784969419176",
+      "1786378147995": "1784969583076",
+      "1788512907407": "1784969631000",
+      "1788512955446": "1784969678636",
+      "1788513155031": "1784969723307",
+      "1789742879251": "1784969804936",
+      "1790350677656": "1784969858264",
+      "1790535532336": "1784969940140"
     }
   },
   "catequesisNotes": {},
@@ -733,7 +770,7 @@
     "2": true
   },
   "fuerzaUnlocked": {},
-  "liturgicalMode": "auto",
+  "liturgicalMode": "adviento",
   "katFontScale": 1.15,
   "katImages": {
     "camino": {},
@@ -857,11 +894,18 @@
   },
   "notes": [
     {
-      "id": "1796056281796",
-      "title": "Plan Pastoral Diocesano",
-      "body": "Traer preparadas 3 situaciones entre las 19 propuestas las compartiremos",
+      "id": "1796750654538",
+      "title": "Cena Navidad 💕🎄🎄",
+      "body": "Este Viernes cenamos juntos",
       "link": "",
-      "date": "2026-11-30T16:31:21.796Z"
+      "date": "2026-12-08T17:24:14.538Z"
+    },
+    {
+      "id": "1796750560921",
+      "title": "Eucaristía",
+      "body": "Este Jueves celebramos la Eucaristía, después tendremos un pequeño compartir.",
+      "link": "",
+      "date": "2026-12-08T17:22:40.921Z"
     },
     {
       "id": "1794741431941",
@@ -869,62 +913,55 @@
       "body": "Película La Cabaña",
       "link": "",
       "date": "2026-11-15T11:17:11.941Z"
-    },
-    {
-      "id": "1794741403123",
-      "title": "Plan Pastoral Diócesis",
-      "body": "Comentar los dos archivos",
-      "link": "",
-      "date": "2026-11-15T11:16:43.123Z"
     }
   ],
   "peticiones": [
     {
-      "id": "1796056621743",
-      "text": "Señor, ayúdanos a entrar en nuestro desierto interior, guardar silencio y escuchar tu voz.",
-      "date": "2026-11-30T16:37:01.743Z"
+      "id": "1796750466488",
+      "text": "Señor, enséñanos a vivir en humildad, sin buscar reconocimientos ni protagonismos, sabiendo que todo lo bueno viene de Ti.",
+      "date": "2026-12-08T17:21:06.488Z"
     },
     {
-      "id": "1796056639548",
-      "text": "Señor, danos humildad para reconocer nuestros obstáculos y valentía para caminar hacia la conversión.",
-      "date": "2026-11-30T16:37:19.548Z"
+      "id": "1796750482420",
+      "text": "Señor, haz de nosotros una voz en el desierto, capaces de anunciar tu presencia con nuestras palabras, actitudes y obras.",
+      "date": "2026-12-08T17:21:22.420Z"
     },
     {
-      "id": "1796056661124",
-      "text": "Señor, Espíritu Santo, prepara nuestro corazón para recibir a Jesús y deja que Él transforme nuestra vida y nuestra comunidad.",
-      "date": "2026-11-30T16:37:41.124Z"
+      "id": "1796750497412",
+      "text": "Señor, abre nuestros ojos y nuestro corazón, para reconocerte presente en medio de nuestra vida, especialmente allí donde menos esperamos encontrarte.",
+      "date": "2026-12-08T17:21:37.412Z"
     }
   ],
   "readings": {
     "primera": {
-      "text": "Lectura del libro de Isaías 40, 1-5. 9-11\n«Consolad, consolad a mi pueblo\n—dice vuestro Dios—;\nhablad al corazón de Jerusalén,\ngritadle,\nque se ha cumplido su servicio\ny está pagado su crimen,\npues de la mano del Señor\nha recibido doble paga por sus pecados».\n\nUna voz grita:\n«En el desierto preparadle\nun camino al Señor;\nallanad en la estepa\nuna calzada para nuestro Dios;\nque los valles se levanten,\nque montes y colinas se abajen,\nque lo torcido se enderece\ny lo escabroso se iguale.\n\nSe revelará la gloria del Señor,\ny la verán todos juntos\n—ha hablado la boca del Señor—».\n\nSúbete a un monte elevado,\nheraldo de Sion;\nalza fuerte la voz,\nheraldo de Jerusalén;\nálzala, no temas,\ndi a las ciudades de Judá:\n«Aquí está vuestro Dios.\n\nMirad, el Señor Dios llega con poder\ny con su brazo manda.\n\nMirad, viene con él su salario\ny su recompensa lo precede.\n\nComo un pastor que apacienta el rebaño,\nreúne con su brazo los corderos\ny los lleva sobre el pecho;\ncuida él mismo a las ovejas que crían».",
+      "text": "Lectura del libro de Isaías 61, 1-2a. 10-11\nEl Espíritu del Señor, Dios, está sobre mí,\nporque el Señor me ha ungido.\nMe ha enviado para dar la buena noticia a los pobres,\npara curar los corazones desgarrados,\nproclamar la amnistía a los cautivos,\ny a los prisioneros la libertad;\npara proclamar un año de gracia del Señor.\nDesbordo de gozo en el Señor,\ny me alegro con mi Dios:\nporque me ha puesto un traje de salvación,\ny me ha envuelto con un manto de justicia,\ncomo novio que se pone la corona,\no novia que se adorna con sus joyas.\nComo el suelo echa sus brotes,\ncomo un jardín hace brotar sus semillas,\nasí el Señor hará brotar la justicia\ny los himnos ante todos los pueblos.",
       "ref": ""
     },
     "segunda": {
-      "text": "Lectura de la segunda carta del apóstol san Pedro 3, 8-14\nNo olvidéis una cosa, queridos míos, que para el Señor un día es como mil años y mil años como un día.\nEl Señor no retrasa su promesa, como piensan algunos, sino que tiene paciencia con vosotros, porque no quiere que nadie se pierda sino que todos accedan a la conversión.\n\nPero el Día del Señor llegará como un ladrón. Entonces los cielos desaparecerán estrepitosamente, los elementos se disolverán abrasados y la tierra con cuantas obras hay en ella quedará al descubierto.\n\nPuesto que todas estas cosas van a disolverse de este modo, ¡qué santa y piadosa debe ser vuestra conducta, mientras esperáis y apresuráis la llegada del Día de Dios!\n\nEse día los cielos se disolverán incendiados y los elementos se derretirán abrasados. Pero nosotros, según su promesa, esperamos unos cielos nuevos y una tierra nueva en los que habite la justicia.\n\nPor eso, queridos míos, mientras esperáis estos acontecimientos, procurad que Dios os encuentre en paz con él, intachables e irreprochables.",
+      "text": "Lectura de la primera carta del apóstol San Pablo a los Tesalonicenses 5, 16-24\nHermanos:\nEstad siempre alegres. Sed constantes en orar. Dad gracias en toda ocasión: esta es la voluntad de Dios en Cristo Jesús respecto de vosotros.\nNo apaguéis el espíritu, no despreciéis las profecías. Examinadlo todo; quedaos con lo bueno.\nGuardaos de toda clase de mal. Que el mismo Dios de la paz os santifique totalmente, y que todo vuestro espíritu, alma y cuerpo, se mantenga sin reproche hasta la venida de nuestro Señor Jesucristo.\nEl que os llama es fiel, y él lo realizará.",
       "ref": ""
     },
     "salmo": {
-      "text": "Salmo 84, 9ab 10. 11-12. 13-14\n\n R/. Muéstranos, Señor, tu misericordia y danos tu salvación\n\nVoy a escuchar lo que dice el Señor:\n«Dios anuncia la paz\na su pueblo y a sus amigos».\nLa salvación está cerca de los que le temen,\ny la gloria habitará en nuestra tierra. R/.\n\nLa misericordia y la fidelidad se encuentran,\nla justicia y la paz se besan;\nla fidelidad brota de la tierra,\ny la justicia mira desde el cielo. R/.\n\nEl Señor nos dará la lluvia,\ny nuestra tierra dará su fruto.\nLa justicia marchará ante él,\ny sus pasos señalarán el camino. R/.",
+      "text": "R/. Me alegro con mi Dios.\nProclama mi alma la grandeza del Señor,\nse alegra mi espíritu en Dios, mi salvador;\nporque ha mirado la humildad de su esclava.\nDesde ahora me felicitarán todas las generaciones. R/.\n\nPorque el Poderoso ha hecho obras grandes en mí:\nsu nombre es santo,\ny su misericordia llega a sus fieles\nde generación en generación. R/.\n\nA los hambrientos los colma de bienes\ny a los ricos los despide vacíos.\nAuxilia a Israel, su siervo,\nacordándose de la misericordia. R/.",
       "ref": ""
     },
     "evangelio": {
-      "text": "Lectura del santo evangelio según san Marcos 1, 1-8\nComienza el Evangelio de Jesucristo, Hijo de Dios.\n\nComo está escrito en el profeta Isaías:\n«Yo envío a mi mensajero delante de ti,\nel cual preparará tu camino;\nvoz del que grita en el desierto:\n“Preparad el camino del Señor,\nenderezad sus senderos”».\n\nSe presentó Juan en el desierto bautizando y predicando un bautismo de conversión para el perdón de los pecados. Acudía a él toda la región de Judea y toda la gente de Jerusalén. Él los bautizaba en el río Jordán y confesaban sus pecados.\n\nJuan iba vestido de piel de camello, con una correa de cuero a la cintura y se alimentaba de saltamontes y miel silvestre. Y proclamaba:\n«Detrás de mí viene el que es más fuerte que yo y no merezco agacharme para desatarle la correa de sus sandalias. Yo os he bautizado con agua, pero él os bautizará con Espíritu Santo».",
+      "text": "Lectura del santo evangelio según san Juan 1, 6-8. 19-28\nSurgió un hombre enviado por Dios, que se llamaba Juan: este venía como testigo, para dar testimonio de la luz, para que todos creyeran por medio de él.\nNo era él la luz, sino el que daba testimonio de la luz. Y este es el testimonio de Juan, cuando los judíos enviaron desde Jerusalén sacerdotes y levitas a que le preguntaran:\n«¿Tú quién eres?».\nEl confesó y no negó; confesó:\n«Yo no soy el Mesías».\nLe preguntaron:\n«¿Entonces, qué? ¿Eres tú Elías?».\nÉl dijo:\n«No lo soy».\n«¿Eres tú el Profeta?».\nRespondió:\n«No».\nY le dijeron:\n«¿Quién eres, para que podamos dar una respuesta a los que nos han enviado? ¿Qué dices de ti mismo?».\nÉl contestó:\n«Yo soy la voz que grita en el desierto: “Allanad el camino del Señor”, como dijo el profeta Isaías».\nEntre los enviados había fariseos y le preguntaron:\n«Entonces, ¿por qué bautizas si tú no eres el Mesías, ni Elías, ni el Profeta?».\nJuan les respondió:\n«Yo bautizo con agua; en medio de vosotros hay uno que no conocéis, el que viene detrás de mí, y al que no soy digno de desatar la correa de la sandalia».\nEsto pasaba en Betania, en la otra orilla del Jordán, donde Juan estaba bautizando.",
       "ref": ""
     }
   },
   "keywords": [
     {
-      "id": "1796056570088",
-      "text": "PREPARAR Abrir espacio a Dios, reconocer lo que necesita cambiar y permitir que Jesús transforme nuestro corazón.",
-      "date": "2026-11-30T16:36:10.088Z"
+      "id": "1796750379741",
+      "text": "HUMILDAD Ser humildes es dejar de ocupar el lugar de Dios para que Él pueda manifestarse a través de nosotros.",
+      "date": "2026-12-08T17:19:39.741Z"
     }
   ],
   "comments": [
     {
-      "id": "1796056495457",
-      "text": "Reflexión desde la espiritualidad de los Padres del Desierto\nJuan Bautista nos invita a preparar el camino del Señor, pero ese camino comienza dentro de nosotros. Los Padres del Desierto insistían en la necesidad de entrar en el propio corazón, reconocer aquello que nos aleja de Dios y vivir con humildad y sencillez.\n\nEl desierto representa ese espacio interior donde dejamos de lado el ruido, las distracciones y las falsas seguridades para escuchar a Dios.\n\nConvertirse no es solamente corregir nuestros errores; es dejar que Dios transforme nuestra manera de vivir. Juan no se anuncia a sí mismo: prepara el camino para Jesús. También nosotros estamos llamados a quitar los obstáculos que impiden que Cristo ocupe el centro de nuestra vida.",
-      "date": "2026-11-30T16:34:55.457Z"
+      "id": "1796750351485",
+      "text": "Juan Bautista nos enseña una de las actitudes más profundas de la vida espiritual: saber ocupar nuestro lugar delante de Dios. Cuando le preguntan quién es, no busca reconocimiento ni protagonismo. No se atribuye títulos que no le corresponden. Sencillamente afirma: «Yo soy la voz que grita en el desierto».\n\nLos Padres del Desierto insistían en la importancia de la humildad, el silencio y el conocimiento de uno mismo. El verdadero camino espiritual comienza cuando dejamos de querer ser el centro y permitimos que Dios ocupe ese lugar.\n\nAbba Poemen decía que quien reconoce sus propias limitaciones encuentra el camino de la humildad. Juan Bautista vive precisamente esta actitud: no quiere atraer las miradas hacia sí mismo, sino ayudar a descubrir a Aquel que ya está en medio de nosotros, aunque muchas veces no sepamos reconocerlo.\n\nTambién nosotros podemos convertirnos en voz que anuncia a Jesús con nuestra vida, nuestros gestos y nuestras palabras. Pero para ello necesitamos despejar el desierto de nuestro corazón: quitar el orgullo, las preocupaciones, las prisas y todo aquello que nos impide reconocer su presencia.\n\nLa pregunta no es cuánto protagonismo tenemos, sino si nuestra vida ayuda a otros a encontrarse con Jesús.",
+      "date": "2026-12-08T17:19:11.485Z"
     }
   ],
   "conclusions": [
@@ -1139,6 +1176,17 @@
       "emotionSummary": "",
       "spiritSummary": "",
       "archivedAt": "2026-11-30T16:29:49.730Z"
+    },
+    "2026-12-02": {
+      "keywords": [
+        "PREPARAR Abrir espacio a Dios, reconocer lo que necesita cambiar y permitir que Jesús transforme nuestro corazón."
+      ],
+      "comments": [
+        "Reflexión desde la espiritualidad de los Padres del Desierto\nJuan Bautista nos invita a preparar el camino del Señor, pero ese camino comienza dentro de nosotros. Los Padres del Desierto insistían en la necesidad de entrar en el propio corazón, reconocer aquello que nos aleja de Dios y vivir con humildad y sencillez.\n\nEl desierto representa ese espacio interior donde dejamos de lado el ruido, las distracciones y las falsas seguridades para escuchar a Dios.\n\nConvertirse no es solamente corregir nuestros errores; es dejar que Dios transforme nuestra manera de vivir. Juan no se anuncia a sí mismo: prepara el camino para Jesús. También nosotros estamos llamados a quitar los obstáculos que impiden que Cristo ocupe el centro de nuestra vida."
+      ],
+      "emotionSummary": "",
+      "spiritSummary": "",
+      "archivedAt": "2026-12-08T17:11:07.476Z"
     }
   },
   "calNotes": {
@@ -1155,7 +1203,7 @@
       }
     ]
   },
-  "preguntaVital": "¿Qué obstáculos encuentro hoy en mi interior que dificultan que Jesús entre y actúe en mi vida?\n\n¿Soy capaz de reconocer con humildad aquello que necesito cambiar, o intento justificar siempre mi manera de actuar?",
+  "preguntaVital": "1. Juan Bautista sabía quién era y, sobre todo, quién no era. ¿Qué protagonismos, seguridades o reconocimientos necesito dejar para que Jesús sea verdaderamente el centro de mi vida?\n\n2. Juan anuncia que Jesús está en medio de ellos, pero no lo conocen. ¿Soy capaz de descubrir la presencia del Señor en las personas y situaciones cotidianas, o vivo demasiado distraído para reconocerlo?",
   "calMonth": 8,
   "calYear": 2026,
   "asistencia": {
@@ -1194,7 +1242,7 @@
   ],
   "videoLink": "",
   "videoWhen": "",
-  "prayerWeekDate": "2026-12-03",
+  "prayerWeekDate": "2026-12-10",
   "githubJsonUrl": "https://jcralcaraz68-cyber.github.io/Jose-y-Maria/datos.json",
   "poso": [],
   "meetingDay": 4,
@@ -1228,16 +1276,16 @@
   "absences": [],
   "liturgy": {
     "gospel": {
-      "ref": "Jn 15,9-17",
-      "title": "Permaneced en mi amor",
-      "text": "En aquel tiempo, dijo Jesús a sus discípulos: «Como el Padre me ha amado, así os he amado yo; permaneced en mi amor. Si guardáis mis mandamientos, permaneceréis en mi amor, lo mismo que yo he guardado los mandamientos de mi Padre. Os he dicho esto para que mi alegría esté en vosotros, y vuestra alegría sea perfecta. Este es mi mandamiento: que os améis unos a otros como yo os he amado.»"
+      "ref": "Mc 1,14-20",
+      "title": "La llamada de los primeros discípulos",
+      "text": "Jesús fue a Galilea a proclamar el Evangelio de Dios. Decía: «Se ha cumplido el plazo, el reino de Dios está cerca; convertíos y creed en el Evangelio.» Pasando junto al lago vio a Simón y a Andrés echando las redes. Les dijo: «Venid detrás de mí, y os haré pescadores de hombres.» Inmediatamente dejaron las redes y lo siguieron."
     },
     "psalm": {
-      "ref": "Sal 15",
-      "antiphon": "Protégeme, Dios mío, que me refugio en ti.",
-      "text": "Protégeme, Dios mío, que me refugio en ti.\nEl Señor es el lote de mi heredad."
+      "ref": "Sal 117",
+      "antiphon": "Alabad al Señor porque es bueno.",
+      "text": "Dad gracias al Señor porque es bueno,\nporque es eterna su misericordia."
     },
-    "sunday": "2026-11-28T23:00:00.000Z"
+    "sunday": "2026-12-05T23:00:00.000Z"
   },
   "weekOrder": [
     "1783274652807",
