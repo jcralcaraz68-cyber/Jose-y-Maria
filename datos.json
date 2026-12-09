@@ -894,18 +894,18 @@
   },
   "notes": [
     {
+      "id": "1796818898756",
+      "title": "",
+      "body": "Este Jueves Celebramos la Eucaristía, después tendremos un compartir, terminaremos de comentar la Cena de Navidad y ensayaremos el villancico !!!!",
+      "link": "",
+      "date": "2026-12-09T12:21:38.756Z"
+    },
+    {
       "id": "1796750654538",
       "title": "Cena Navidad 💕🎄🎄",
       "body": "Este Viernes cenamos juntos",
       "link": "",
       "date": "2026-12-08T17:24:14.538Z"
-    },
-    {
-      "id": "1796750560921",
-      "title": "Eucaristía",
-      "body": "Este Jueves celebramos la Eucaristía, después tendremos un pequeño compartir.",
-      "link": "",
-      "date": "2026-12-08T17:22:40.921Z"
     },
     {
       "id": "1794741431941",
@@ -1244,7 +1244,6 @@
   "videoWhen": "",
   "prayerWeekDate": "2026-12-10",
   "githubJsonUrl": "https://jcralcaraz68-cyber.github.io/Jose-y-Maria/datos.json",
-  "poso": [],
   "meetingDay": 4,
   "nextMeetingDate": "2026-07-30",
   "prayerAssignments": {
@@ -1287,6 +1286,7 @@
     },
     "sunday": "2026-12-05T23:00:00.000Z"
   },
+  "poso": [],
   "weekOrder": [
     "1783274652807",
     "1785321799733",
