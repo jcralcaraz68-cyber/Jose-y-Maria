@@ -719,43 +719,6 @@
       "1789742879251": "1784969723307",
       "1790350677656": "1784969804936",
       "1790535532336": "1784969858264"
-    },
-    "2026-12-10": {
-      "1783274652807": "1784969982412",
-      "1783274689711": "1784970069420",
-      "1784968776171": "1784970133516",
-      "1784968911799": "1784970174941",
-      "1784969048352": "1784970208541",
-      "1784969121884": "1784970248201",
-      "1784969184616": "1784970285032",
-      "1784969232548": "1784970344880",
-      "1784969297575": "1784970384780",
-      "1784969340689": "1785321799733",
-      "1784969419176": "1786378147995",
-      "1784969583076": "1788512907407",
-      "1784969631000": "1788512955446",
-      "1784969678636": "1788513155031",
-      "1784969723307": "1789742879251",
-      "1784969804936": "1790350677656",
-      "1784969858264": "1790535532336",
-      "1784969940140": "1783274652807",
-      "1784969982412": "1783274689711",
-      "1784970069420": "1784968776171",
-      "1784970133516": "1784968911799",
-      "1784970174941": "1784969048352",
-      "1784970208541": "1784969121884",
-      "1784970248201": "1784969184616",
-      "1784970285032": "1784969232548",
-      "1784970344880": "1784969297575",
-      "1784970384780": "1784969340689",
-      "1785321799733": "1784969419176",
-      "1786378147995": "1784969583076",
-      "1788512907407": "1784969631000",
-      "1788512955446": "1784969678636",
-      "1788513155031": "1784969723307",
-      "1789742879251": "1784969804936",
-      "1790350677656": "1784969858264",
-      "1790535532336": "1784969940140"
     }
   },
   "catequesisNotes": {},
@@ -770,7 +733,7 @@
     "2": true
   },
   "fuerzaUnlocked": {},
-  "liturgicalMode": "adviento",
+  "liturgicalMode": "auto",
   "katFontScale": 1.15,
   "katImages": {
     "camino": {},
@@ -892,76 +855,54 @@
     "vivamos": {},
     "fuerza": {}
   },
-  "notes": [
-    {
-      "id": "1796818898756",
-      "title": "",
-      "body": "Este Jueves Celebramos la Eucaristía, después tendremos un compartir, terminaremos de comentar la Cena de Navidad y ensayaremos el villancico !!!!",
-      "link": "",
-      "date": "2026-12-09T12:21:38.756Z"
-    },
-    {
-      "id": "1796750654538",
-      "title": "Cena Navidad 💕🎄🎄",
-      "body": "Este Viernes cenamos juntos",
-      "link": "",
-      "date": "2026-12-08T17:24:14.538Z"
-    },
-    {
-      "id": "1794741431941",
-      "title": "",
-      "body": "Película La Cabaña",
-      "link": "",
-      "date": "2026-11-15T11:17:11.941Z"
-    }
-  ],
+  "notes": [],
   "peticiones": [
     {
-      "id": "1796750466488",
-      "text": "Señor, enséñanos a vivir en humildad, sin buscar reconocimientos ni protagonismos, sabiendo que todo lo bueno viene de Ti.",
-      "date": "2026-12-08T17:21:06.488Z"
+      "id": "1797266238568",
+      "text": "Señor, enséñanos, como a María, a escuchar tu Palabra con un corazón abierto y disponible.",
+      "date": "2026-12-14T16:37:18.568Z"
     },
     {
-      "id": "1796750482420",
-      "text": "Señor, haz de nosotros una voz en el desierto, capaces de anunciar tu presencia con nuestras palabras, actitudes y obras.",
-      "date": "2026-12-08T17:21:22.420Z"
+      "id": "1797266254558",
+      "text": "Señor, ayúdanos a confiar en ti cuando no comprendemos lo que sucede y sentimos miedo ante lo desconocido.",
+      "date": "2026-12-14T16:37:34.558Z"
     },
     {
-      "id": "1796750497412",
-      "text": "Señor, abre nuestros ojos y nuestro corazón, para reconocerte presente en medio de nuestra vida, especialmente allí donde menos esperamos encontrarte.",
-      "date": "2026-12-08T17:21:37.412Z"
+      "id": "1797266342453",
+      "text": "Espíritu Santo, ven a nuestra vida, transforma nuestro corazón y danos la sencillez y la valentía de María para decir cada día: «Hágase en mí según tu palabra».",
+      "date": "2026-12-14T16:39:02.453Z"
     }
   ],
   "readings": {
     "primera": {
-      "text": "Lectura del libro de Isaías 61, 1-2a. 10-11\nEl Espíritu del Señor, Dios, está sobre mí,\nporque el Señor me ha ungido.\nMe ha enviado para dar la buena noticia a los pobres,\npara curar los corazones desgarrados,\nproclamar la amnistía a los cautivos,\ny a los prisioneros la libertad;\npara proclamar un año de gracia del Señor.\nDesbordo de gozo en el Señor,\ny me alegro con mi Dios:\nporque me ha puesto un traje de salvación,\ny me ha envuelto con un manto de justicia,\ncomo novio que se pone la corona,\no novia que se adorna con sus joyas.\nComo el suelo echa sus brotes,\ncomo un jardín hace brotar sus semillas,\nasí el Señor hará brotar la justicia\ny los himnos ante todos los pueblos.",
+      "text": "Lectura del segundo libro de Samuel 7,1-5.8b-12.14a.16\nCuando el rey David se asentó en su casa y el Señor le hubo dado reposo de todos sus enemigos de alrededor, dijo al profeta Natán:\n«Mira, yo habito en una casa de cedro, mientras el Arca de Dios habita en una tienda».\nNatán dijo al rey:\n«Ve y haz lo que desea tu corazón, pues el Señor está contigo».\nAquella noche vino esta palabra del Señor a Natán:\n«Ve y habla a mi siervo David: “Así dice el Señor: ¿Tú me vas a construir una casa para morada mía?\nYo te tomé del pastizal, de andar tras el rebaño, para que fueras jefe de mi pueblo Israel. He estado a tu lado por donde quiera que has ido, he suprimido a todos tus enemigos ante ti y te he hecho tan famoso como los grandes de la tierra. Dispondré un lugar para mi pueblo Israel y lo plantaré para que resida en él sin que lo inquieten, ni le hagan más daño los malvados, como antaño, cuando nombraba jueces sobre mi pueblo Israel. A ti te he dado reposo de todos tus enemigos. Pues bien, el Señor te anuncia que te va a edificar una casa.\nEn efecto, cuando se cumplan tus días y reposes con tus padres, yo suscitaré descendencia tuya después de ti. Al que salga de tus entrañas le afirmaré su reino. Yo seré para él un padre y él será para mí un hijo.\nTu casa y tu reino se mantendrán siempre firmes ante mí, tu trono durará para siempre”».",
       "ref": ""
     },
     "segunda": {
-      "text": "Lectura de la primera carta del apóstol San Pablo a los Tesalonicenses 5, 16-24\nHermanos:\nEstad siempre alegres. Sed constantes en orar. Dad gracias en toda ocasión: esta es la voluntad de Dios en Cristo Jesús respecto de vosotros.\nNo apaguéis el espíritu, no despreciéis las profecías. Examinadlo todo; quedaos con lo bueno.\nGuardaos de toda clase de mal. Que el mismo Dios de la paz os santifique totalmente, y que todo vuestro espíritu, alma y cuerpo, se mantenga sin reproche hasta la venida de nuestro Señor Jesucristo.\nEl que os llama es fiel, y él lo realizará.",
+      "text": "Lectura de la carta del apóstol san Pablo a los Romanos 16, 25-27\nHermanos:\nAl que puede consolidaros según mi Evangelio y el mensaje de Jesucristo que proclamo, conforme a la revelación del misterio mantenido en secreto durante siglos eternos y manifestado ahora mediante las Escrituras proféticas, dado a conocer según disposición del Dios eterno para que todas las gentes llegaran a la obediencia de la fe; a Dios, único Sabio, por Jesucristo, la gloria por los siglos de los siglos. Amén.",
       "ref": ""
     },
     "salmo": {
-      "text": "R/. Me alegro con mi Dios.\nProclama mi alma la grandeza del Señor,\nse alegra mi espíritu en Dios, mi salvador;\nporque ha mirado la humildad de su esclava.\nDesde ahora me felicitarán todas las generaciones. R/.\n\nPorque el Poderoso ha hecho obras grandes en mí:\nsu nombre es santo,\ny su misericordia llega a sus fieles\nde generación en generación. R/.\n\nA los hambrientos los colma de bienes\ny a los ricos los despide vacíos.\nAuxilia a Israel, su siervo,\nacordándose de la misericordia. R/.",
+      "text": "Salmo 88, 2-3. 4-5. 27 y 29 R/. Cantaré eternamente tus misericordias, Señor.\nCantaré eternamente las misericordias del Señor,\nanunciaré tu fidelidad por todas las edades.\nPorque dijiste: «Tu misericordia es un edificio eterno»,\nmás que el cielo has afianzado tu fidelidad. R/.\n\n«Sellé una alianza con mí elegido,\njurando a David, mi siervo:\nTe fundaré un linaje perpetuo,\nedificaré tu trono para todas las edades». R/.\n\n«Él me invocará: “Tú eres mi padre,\nmi Dios, mi Roca salvadora”.\nLe mantendré eternamente mi favor,\ny mi alianza con él será estable. R/.",
       "ref": ""
     },
     "evangelio": {
-      "text": "Lectura del santo evangelio según san Juan 1, 6-8. 19-28\nSurgió un hombre enviado por Dios, que se llamaba Juan: este venía como testigo, para dar testimonio de la luz, para que todos creyeran por medio de él.\nNo era él la luz, sino el que daba testimonio de la luz. Y este es el testimonio de Juan, cuando los judíos enviaron desde Jerusalén sacerdotes y levitas a que le preguntaran:\n«¿Tú quién eres?».\nEl confesó y no negó; confesó:\n«Yo no soy el Mesías».\nLe preguntaron:\n«¿Entonces, qué? ¿Eres tú Elías?».\nÉl dijo:\n«No lo soy».\n«¿Eres tú el Profeta?».\nRespondió:\n«No».\nY le dijeron:\n«¿Quién eres, para que podamos dar una respuesta a los que nos han enviado? ¿Qué dices de ti mismo?».\nÉl contestó:\n«Yo soy la voz que grita en el desierto: “Allanad el camino del Señor”, como dijo el profeta Isaías».\nEntre los enviados había fariseos y le preguntaron:\n«Entonces, ¿por qué bautizas si tú no eres el Mesías, ni Elías, ni el Profeta?».\nJuan les respondió:\n«Yo bautizo con agua; en medio de vosotros hay uno que no conocéis, el que viene detrás de mí, y al que no soy digno de desatar la correa de la sandalia».\nEsto pasaba en Betania, en la otra orilla del Jordán, donde Juan estaba bautizando.",
+      "text": "Lectura del santo evangelio según san Lucas 1, 26-38\nEn aquel tiempo, el ángel Gabriel fue enviado por Dios a una ciudad de Galilea llamada Nazaret, a una virgen desposada con un hombre llamado José, de la casa de David; el nombre de la virgen era María.\nEl ángel, entrando en su presencia, dijo:\n«Alégrate, llena de gracia, el Señor está contigo».\nElla se turbó grandemente ante estas palabras y se preguntaba qué saludo era aquel.\nEl ángel le dijo:\n«No temas, María, porque has encontrado gracia ante Dios. Concebirás en tu vientre y darás a luz un hijo, y le pondrás por nombre Jesús. Será grande, se llamará Hijo del Altísimo, el Señor Dios le dará el trono de David, su padre; reinará sobre la casa de Jacob para siempre, y su reino no tendrá fin».\nY María dijo al ángel:\n«¿Cómo será eso, pues no conozco varón?».\nEl ángel le contestó:\n«El Espíritu Santo vendrá sobre ti, y la fuerza del Altísimo te cubrirá con su sombra; por eso el Santo que va a nacer será llamado Hijo de Dios. También tu pariente Isabel ha concebido un hijo en su vejez, y ya está de seis meses la que llamaban estéril, porque para Dios nada hay imposible».\nMaría contestó:\n«He aquí la esclava del Señor; hágase en mí según tu palabra».\nY el ángel se retiró.",
       "ref": ""
     }
   },
   "keywords": [
     {
-      "id": "1796750379741",
-      "text": "HUMILDAD Ser humildes es dejar de ocupar el lugar de Dios para que Él pueda manifestarse a través de nosotros.",
-      "date": "2026-12-08T17:19:39.741Z"
+      "id": "1797266498615",
+      "text": "\"CONFIANZA Confiar no significa no tener miedo ni comprenderlo todo, sino abrir el corazón y permitir que Dios actúe en nuestra vida.\"",
+      "date": "2026-12-14T16:41:38.615Z"
     }
   ],
   "comments": [
     {
-      "id": "1796750351485",
-      "text": "Juan Bautista nos enseña una de las actitudes más profundas de la vida espiritual: saber ocupar nuestro lugar delante de Dios. Cuando le preguntan quién es, no busca reconocimiento ni protagonismo. No se atribuye títulos que no le corresponden. Sencillamente afirma: «Yo soy la voz que grita en el desierto».\n\nLos Padres del Desierto insistían en la importancia de la humildad, el silencio y el conocimiento de uno mismo. El verdadero camino espiritual comienza cuando dejamos de querer ser el centro y permitimos que Dios ocupe ese lugar.\n\nAbba Poemen decía que quien reconoce sus propias limitaciones encuentra el camino de la humildad. Juan Bautista vive precisamente esta actitud: no quiere atraer las miradas hacia sí mismo, sino ayudar a descubrir a Aquel que ya está en medio de nosotros, aunque muchas veces no sepamos reconocerlo.\n\nTambién nosotros podemos convertirnos en voz que anuncia a Jesús con nuestra vida, nuestros gestos y nuestras palabras. Pero para ello necesitamos despejar el desierto de nuestro corazón: quitar el orgullo, las preocupaciones, las prisas y todo aquello que nos impide reconocer su presencia.\n\nLa pregunta no es cuánto protagonismo tenemos, sino si nuestra vida ayuda a otros a encontrarse con Jesús.",
-      "date": "2026-12-08T17:19:11.485Z"
+      "id": "1797266514387",
+      "text": "María nos enseña que la fe no consiste en tenerlo todo claro, sino en aprender a confiar en Dios incluso cuando no sabemos cómo será el camino. Ante el anuncio del ángel, María siente turbación, pregunta y busca comprender. No oculta sus dudas, pero tampoco deja que el miedo tenga la última palabra. Escucha, acoge y se abandona a la acción del Espíritu Santo. Los Padres del Desierto nos recuerdan la importancia del silencio interior para escuchar a Dios y no dejarnos dominar por nuestros pensamientos y temores. María no intenta controlar lo que va a suceder; se pone en manos de Dios. Su «hágase» es una respuesta de amor y confianza. Nos invita a dejar que Dios también pueda hacer su obra en nuestra vida.",
+      "date": "2026-12-14T16:41:54.387Z"
     }
   ],
   "conclusions": [
@@ -1177,7 +1118,7 @@
       "spiritSummary": "",
       "archivedAt": "2026-11-30T16:29:49.730Z"
     },
-    "2026-12-02": {
+    "2026-12-09": {
       "keywords": [
         "PREPARAR Abrir espacio a Dios, reconocer lo que necesita cambiar y permitir que Jesús transforme nuestro corazón."
       ],
@@ -1186,7 +1127,7 @@
       ],
       "emotionSummary": "",
       "spiritSummary": "",
-      "archivedAt": "2026-12-08T17:11:07.476Z"
+      "archivedAt": "2026-12-14T16:36:48.737Z"
     }
   },
   "calNotes": {
@@ -1203,7 +1144,7 @@
       }
     ]
   },
-  "preguntaVital": "1. Juan Bautista sabía quién era y, sobre todo, quién no era. ¿Qué protagonismos, seguridades o reconocimientos necesito dejar para que Jesús sea verdaderamente el centro de mi vida?\n\n2. Juan anuncia que Jesús está en medio de ellos, pero no lo conocen. ¿Soy capaz de descubrir la presencia del Señor en las personas y situaciones cotidianas, o vivo demasiado distraído para reconocerlo?",
+  "preguntaVital": "1. ¿Qué situaciones de mi vida me cuesta poner en manos de Dios porque necesito tenerlo todo controlado? 2. ¿Soy capaz de escuchar a Dios en medio de mis dudas y miedos, como hizo María?",
   "calMonth": 8,
   "calYear": 2026,
   "asistencia": {
@@ -1238,12 +1179,18 @@
       "id": "or1791974136968",
       "title": "Oración de Abandono",
       "text": "Padre mío,\n\nme abandono a Ti.\nHaz de mí lo que quieras.\n\nLo que hagas de mí te lo agradezco,\nestoy dispuesto a todo,\nlo acepto todo.\nCon tal que Tu voluntad se haga en mí\ny en todas tus criaturas,\nno deseo nada más, Dios mío.\n\nPongo mi vida en Tus manos.\nTe la doy, Dios mío,\ncon todo el amor de mi corazón,\nporque te amo,\ny porque para mí amarte es darme,\nentregarme en Tus manos sin medida,\ncon infinita confianza,\nporque Tu eres mi Padre."
+    },
+    {
+      "id": "or1797266988479",
+      "title": "Comisión",
+      "text": "Propuesta de 4 comisiones\n1. Comisión de Liturgia, Oración y Espiritualidad\nCuidar la relación con Dios y la celebración de la fe.\n- Preparar las celebraciones y lecturas.\n- Organizar las peticiones y los cantos.\n- Promover momentos de oración comunitaria.\n- Preparar vigilias, adoraciones y retiros.\n- Fomentar la oración y la reflexión del Evangelio.\n2. Comisión de Vida Comunitaria y Acción Social\nCuidar a las personas y vivir la fraternidad.\n- Mantener el contacto con todos los miembros.\n- Llamar a quienes dejan de participar.\n- Acoger e integrar a las personas nuevas.\n- Detectar situaciones de soledad o necesidad.\n- Organizar encuentros, convivencias y eventos.\n- Promover acciones solidarias y acompañar a quienes lo necesiten.\n3. Comisión de Catequesis y Formación\nCrecer juntos en el conocimiento de Jesús.\n- Preparar encuentros de formación.\n- Profundizar en la Palabra de Dios.\n- Organizar catequesis y charlas.\n- Proponer retiros y espacios de crecimiento espiritual.\n- Compartir testimonios y experiencias de fe.\n4. Comisión de Comunicación y Organización\nFacilitar la coordinación y la participación.\n- Gestionar los grupos de WhatsApp.\n- Comunicar reuniones y actividades.\n- Preparar calendarios.\n- Coordinar espacios y materiales.\n- Compartir acuerdos y tareas de las comisiones."
     }
   ],
   "videoLink": "",
   "videoWhen": "",
-  "prayerWeekDate": "2026-12-10",
+  "prayerWeekDate": "2026-12-03",
   "githubJsonUrl": "https://jcralcaraz68-cyber.github.io/Jose-y-Maria/datos.json",
+  "poso": [],
   "meetingDay": 4,
   "nextMeetingDate": "2026-07-30",
   "prayerAssignments": {
@@ -1275,18 +1222,17 @@
   "absences": [],
   "liturgy": {
     "gospel": {
-      "ref": "Mc 1,14-20",
-      "title": "La llamada de los primeros discípulos",
-      "text": "Jesús fue a Galilea a proclamar el Evangelio de Dios. Decía: «Se ha cumplido el plazo, el reino de Dios está cerca; convertíos y creed en el Evangelio.» Pasando junto al lago vio a Simón y a Andrés echando las redes. Les dijo: «Venid detrás de mí, y os haré pescadores de hombres.» Inmediatamente dejaron las redes y lo siguieron."
+      "ref": "Jn 6,51-58",
+      "title": "El pan de vida",
+      "text": "Jesús dijo: «Yo soy el pan vivo que ha bajado del cielo; el que coma de este pan vivirá para siempre. El que come mi carne y bebe mi sangre tiene vida eterna, y yo lo resucitaré en el último día. Mi carne es verdadera comida y mi sangre verdadera bebida.»"
     },
     "psalm": {
-      "ref": "Sal 117",
-      "antiphon": "Alabad al Señor porque es bueno.",
-      "text": "Dad gracias al Señor porque es bueno,\nporque es eterna su misericordia."
+      "ref": "Sal 22",
+      "antiphon": "El Señor es mi pastor, nada me falta.",
+      "text": "El Señor es mi pastor, nada me falta:\nen verdes praderas me hace recostar."
     },
-    "sunday": "2026-12-05T23:00:00.000Z"
+    "sunday": "2026-12-12T23:00:00.000Z"
   },
-  "poso": [],
   "weekOrder": [
     "1783274652807",
     "1785321799733",
