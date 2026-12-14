@@ -1179,18 +1179,30 @@
       "id": "or1791974136968",
       "title": "Oración de Abandono",
       "text": "Padre mío,\n\nme abandono a Ti.\nHaz de mí lo que quieras.\n\nLo que hagas de mí te lo agradezco,\nestoy dispuesto a todo,\nlo acepto todo.\nCon tal que Tu voluntad se haga en mí\ny en todas tus criaturas,\nno deseo nada más, Dios mío.\n\nPongo mi vida en Tus manos.\nTe la doy, Dios mío,\ncon todo el amor de mi corazón,\nporque te amo,\ny porque para mí amarte es darme,\nentregarme en Tus manos sin medida,\ncon infinita confianza,\nporque Tu eres mi Padre."
-    },
-    {
-      "id": "or1797266988479",
-      "title": "Comisión",
-      "text": "Propuesta de 4 comisiones\n1. Comisión de Liturgia, Oración y Espiritualidad\nCuidar la relación con Dios y la celebración de la fe.\n- Preparar las celebraciones y lecturas.\n- Organizar las peticiones y los cantos.\n- Promover momentos de oración comunitaria.\n- Preparar vigilias, adoraciones y retiros.\n- Fomentar la oración y la reflexión del Evangelio.\n2. Comisión de Vida Comunitaria y Acción Social\nCuidar a las personas y vivir la fraternidad.\n- Mantener el contacto con todos los miembros.\n- Llamar a quienes dejan de participar.\n- Acoger e integrar a las personas nuevas.\n- Detectar situaciones de soledad o necesidad.\n- Organizar encuentros, convivencias y eventos.\n- Promover acciones solidarias y acompañar a quienes lo necesiten.\n3. Comisión de Catequesis y Formación\nCrecer juntos en el conocimiento de Jesús.\n- Preparar encuentros de formación.\n- Profundizar en la Palabra de Dios.\n- Organizar catequesis y charlas.\n- Proponer retiros y espacios de crecimiento espiritual.\n- Compartir testimonios y experiencias de fe.\n4. Comisión de Comunicación y Organización\nFacilitar la coordinación y la participación.\n- Gestionar los grupos de WhatsApp.\n- Comunicar reuniones y actividades.\n- Preparar calendarios.\n- Coordinar espacios y materiales.\n- Compartir acuerdos y tareas de las comisiones."
     }
   ],
   "videoLink": "",
   "videoWhen": "",
+  "comunicaciones": [
+    {
+      "id": "cx1797272300799696",
+      "tipo": "com",
+      "title": "",
+      "text": "",
+      "date": "2026-12-14T18:18:20.799Z",
+      "upd": "2026-12-14T18:18:20.799Z"
+    },
+    {
+      "id": "cx1797272204359712",
+      "tipo": "proy",
+      "title": "Comisiones ",
+      "text": "Propuesta de 4 comisiones\n1. Comisión de Liturgia, Oración y Espiritualidad\nCuidar la relación con Dios y la celebración de la fe.\n- Preparar las celebraciones y lecturas.\n- Organizar las peticiones y los cantos.\n- Promover momentos de oración comunitaria.\n- Preparar vigilias, adoraciones y retiros.\n- Fomentar la oración y la reflexión del Evangelio.\n2. Comisión de Vida Comunitaria y Acción Social\nCuidar a las personas y vivir la fraternidad.\n- Mantener el contacto con todos los miembros.\n- Llamar a quienes dejan de participar.\n- Acoger e integrar a las personas nuevas.\n- Detectar situaciones de soledad o necesidad.\n- Organizar encuentros, convivencias y eventos.\n- Promover acciones solidarias y acompañar a quienes lo necesiten.\n3. Comisión de Catequesis y Formación\nCrecer juntos en el conocimiento de Jesús.\n- Preparar encuentros de formación.\n- Profundizar en la Palabra de Dios.\n- Organizar catequesis y charlas.\n- Proponer retiros y espacios de crecimiento espiritual.\n- Compartir testimonios y experiencias de fe.\n4. Comisión de Comunicación y Organización\nFacilitar la coordinación y la participación.\n- Gestionar los grupos de WhatsApp.\n- Comunicar reuniones y actividades.\n- Preparar calendarios.\n- Coordinar espacios y materiales.\n- Compartir acuerdos y tareas de las comisiones.",
+      "date": "2026-12-14T18:16:44.359Z",
+      "upd": "2026-12-14T18:18:39.806Z"
+    }
+  ],
   "prayerWeekDate": "2026-12-03",
   "githubJsonUrl": "https://jcralcaraz68-cyber.github.io/Jose-y-Maria/datos.json",
-  "poso": [],
   "meetingDay": 4,
   "nextMeetingDate": "2026-07-30",
   "prayerAssignments": {
@@ -1233,6 +1245,7 @@
     },
     "sunday": "2026-12-12T23:00:00.000Z"
   },
+  "poso": [],
   "weekOrder": [
     "1783274652807",
     "1785321799733",
