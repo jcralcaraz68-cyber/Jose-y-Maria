@@ -820,14 +820,14 @@
     "oracion": {
       "0": [
         {
-          "id": "lk1795536931351968",
-          "label": "Evangelio 26 Noviembre",
-          "url": "https://drive.google.com/file/d/1yzYdliLwjJWBbvISp9EoqK5m_my3cOsB/view?usp=sharing"
-        },
-        {
           "id": "lk1795537103194259",
           "label": "Plan Pastoral Social ",
           "url": "https://drive.google.com/file/d/18DCPYinjN32e0m9KZhMqH499c06ghzL9/view?usp=sharing"
+        },
+        {
+          "id": "lk1797444021036691",
+          "label": "Comic Evangelio Anuncio del Ángel Gabriel ",
+          "url": "https://drive.google.com/file/d/1mQVOg_uRk4FmiKt1fO0X7_4H3CnynXpR/view?usp=sharing"
         }
       ]
     },
@@ -867,6 +867,20 @@
           "id": "lk1792315593041409",
           "label": "Adoración Perpetua",
           "url": "https://www.youtube.com/watch?v=ZT1DQta9Uj0"
+        }
+      ]
+    },
+    "palabra": {
+      "0": [
+        {
+          "id": "lk1797443722883962",
+          "label": "Dinámica del Encuentro ",
+          "url": "https://drive.google.com/file/d/1lIjGms7WzX_xD2K61ibacrEA2-AP3etE/view?usp=sharing"
+        },
+        {
+          "id": "lk1797444334616682",
+          "label": "Evangelio Domingo 20 Diciembre Comic ",
+          "url": "https://drive.google.com/file/d/1mQVOg_uRk4FmiKt1fO0X7_4H3CnynXpR/view?usp=drive_link"
         }
       ]
     }
@@ -1222,14 +1236,6 @@
   "videoWhen": "",
   "comunicaciones": [
     {
-      "id": "cx1797272300799696",
-      "tipo": "com",
-      "title": "",
-      "text": "",
-      "date": "2026-12-14T18:18:20.799Z",
-      "upd": "2026-12-14T18:18:20.799Z"
-    },
-    {
       "id": "cx1797272204359712",
       "tipo": "proy",
       "title": "Comisiones ",
@@ -1240,6 +1246,7 @@
   ],
   "prayerWeekDate": "2026-12-17",
   "githubJsonUrl": "https://jcralcaraz68-cyber.github.io/Jose-y-Maria/datos.json",
+  "poso": [],
   "meetingDay": 4,
   "nextMeetingDate": "2026-07-30",
   "prayerAssignments": {
@@ -1282,7 +1289,6 @@
     },
     "sunday": "2026-12-12T23:00:00.000Z"
   },
-  "poso": [],
   "weekOrder": [
     "1783274652807",
     "1785321799733",
