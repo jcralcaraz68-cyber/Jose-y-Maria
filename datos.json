@@ -820,19 +820,14 @@
     "oracion": {
       "0": [
         {
-          "id": "lk1795536931351968",
-          "label": "Evangelio 26 Noviembre",
-          "url": "https://drive.google.com/file/d/1yzYdliLwjJWBbvISp9EoqK5m_my3cOsB/view?usp=sharing"
-        },
-        {
           "id": "lk1795537103194259",
           "label": "Plan Pastoral Social ",
           "url": "https://drive.google.com/file/d/18DCPYinjN32e0m9KZhMqH499c06ghzL9/view?usp=sharing"
         },
         {
-          "id": "lk1797447606821393",
-          "label": "Navidad Lucas",
-          "url": "https://drive.google.com/file/d/1uLGTGIbxVsViHqn2_9-FK2mXkUFLkE4j/view?usp=sharing"
+          "id": "lk1797444021036691",
+          "label": "Comic Evangelio Anuncio del Ángel Gabriel ",
+          "url": "https://drive.google.com/file/d/1mQVOg_uRk4FmiKt1fO0X7_4H3CnynXpR/view?usp=sharing"
         }
       ]
     },
@@ -875,7 +870,25 @@
         }
       ]
     },
-    "palabra": {}
+    "palabra": {
+      "0": [
+        {
+          "id": "lk1797443722883962",
+          "label": "Dinámica del Encuentro ",
+          "url": "https://drive.google.com/file/d/1lIjGms7WzX_xD2K61ibacrEA2-AP3etE/view?usp=sharing"
+        },
+        {
+          "id": "lk1797444334616682",
+          "label": "Evangelio Domingo 20 Diciembre Comic ",
+          "url": "https://drive.google.com/file/d/1mQVOg_uRk4FmiKt1fO0X7_4H3CnynXpR/view?usp=drive_link"
+        },
+        {
+          "id": "lk1797506989345843",
+          "label": "Felicitaciones ",
+          "url": "https://drive.google.com/file/d/1BC6FoG6zxZqXPVyCcUldPj75SrFgXMyi/view?usp=sharing"
+        }
+      ]
+    }
   },
   "contentEdits": {
     "camino": {
@@ -1228,12 +1241,14 @@
   "videoWhen": "",
   "comunicaciones": [
     {
-      "id": "cx1797272300799696",
+      "id": "cx1797508325088887",
+      "formato": "enlace",
       "tipo": "com",
-      "title": "",
+      "title": "Lo que Belén esconde Lucas ",
       "text": "",
-      "date": "2026-12-14T18:18:20.799Z",
-      "upd": "2026-12-14T18:18:20.799Z"
+      "url": "https://drive.google.com/file/d/1uLGTGIbxVsViHqn2_9-FK2mXkUFLkE4j/view?usp=sharing",
+      "date": "2026-12-17T11:52:05.088Z",
+      "upd": "2026-12-17T11:52:52.857Z"
     },
     {
       "id": "cx1797272204359712",
@@ -1278,16 +1293,16 @@
   "absences": [],
   "liturgy": {
     "gospel": {
-      "ref": "Jn 6,51-58",
-      "title": "El pan de vida",
-      "text": "Jesús dijo: «Yo soy el pan vivo que ha bajado del cielo; el que coma de este pan vivirá para siempre. El que come mi carne y bebe mi sangre tiene vida eterna, y yo lo resucitaré en el último día. Mi carne es verdadera comida y mi sangre verdadera bebida.»"
+      "ref": "Lc 10,25-37",
+      "title": "El buen samaritano",
+      "text": "Un letrado preguntó a Jesús: «¿Qué tengo que hacer para heredar la vida eterna?» Jesús le dijo: «Amarás al Señor tu Dios con todo tu corazón y a tu prójimo como a ti mismo.» El letrado preguntó: «¿Y quién es mi prójimo?»"
     },
     "psalm": {
-      "ref": "Sal 22",
-      "antiphon": "El Señor es mi pastor, nada me falta.",
-      "text": "El Señor es mi pastor, nada me falta:\nen verdes praderas me hace recostar."
+      "ref": "Sal 33",
+      "antiphon": "Gustad y ved qué bueno es el Señor.",
+      "text": "Bendigo al Señor en todo momento,\nsu alabanza está siempre en mi boca."
     },
-    "sunday": "2026-12-12T23:00:00.000Z"
+    "sunday": "2026-12-19T23:00:00.000Z"
   },
   "weekOrder": [
     "1783274652807",
