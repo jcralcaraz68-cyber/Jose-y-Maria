@@ -786,9 +786,7 @@
     "camino": {},
     "vivamos": {},
     "fuerza": {},
-    "intro": {
-      "0": "Presentación de la Catequesis 2026 - 2027"
-    }
+    "intro": {}
   },
   "katLinks": {
     "camino": {},
@@ -879,11 +877,6 @@
     "palabra": {
       "0": [
         {
-          "id": "lk1797772939634721",
-          "label": "Comic Evamgelio 27 Diciembre",
-          "url": "https://drive.google.com/file/d/1ytfjoXTlZDTgUib17ChTl7ApiY9LdcaQ/view?usp=sharing"
-        },
-        {
           "id": "lk1797443722883962",
           "label": "Dinámica del Encuentro ",
           "url": "https://drive.google.com/file/d/1lIjGms7WzX_xD2K61ibacrEA2-AP3etE/view?usp=sharing"
@@ -912,7 +905,15 @@
     "vivamos": {},
     "fuerza": {}
   },
-  "notes": [],
+  "notes": [
+    {
+      "id": "1798719627192",
+      "title": "",
+      "body": "¡¡¡ Acaso no soy yo tu Madre !!!",
+      "link": "",
+      "date": "2026-12-31T12:20:27.192Z"
+    }
+  ],
   "peticiones": [
     {
       "id": "1797871092062",
@@ -1261,14 +1262,24 @@
   "videoWhen": "",
   "comunicaciones": [
     {
+      "id": "cx1798832297960482",
+      "formato": "enlace",
+      "tipo": "com",
+      "title": "De que tiene que salvarme Jesús reflexión 01/01/2027",
+      "text": "",
+      "url": "https://drive.google.com/file/d/1ynnvLpdv8cFYyatPHURt0k13rMYRuwce/view?usp=sharing",
+      "date": "2027-01-01T19:38:17.960Z",
+      "upd": "2027-01-01T19:46:06.499Z"
+    },
+    {
       "id": "cx1797874847973539",
       "formato": "enlace",
       "tipo": "com",
-      "title": "Directorio del encuentro Semanal",
+      "title": "Directorio del encuentro Semanal \" Que hacemos cuando nos reunimos\"",
       "text": "",
       "url": "https://drive.google.com/file/d/1FP5kD7WlqKrp9j0FQAQ8jXAFJjgFjkPN/view?usp=sharing",
       "date": "2026-12-21T17:40:47.973Z",
-      "upd": "2026-12-21T17:51:10.673Z"
+      "upd": "2027-01-01T19:41:34.967Z"
     },
     {
       "id": "cx1797508325088887",
@@ -1338,16 +1349,16 @@
   "absences": [],
   "liturgy": {
     "gospel": {
-      "ref": "Mt 5,1-12",
-      "title": "Las bienaventuranzas",
-      "text": "Jesús subió al monte y enseñaba: Dichosos los pobres de espíritu, porque de ellos es el reino de los cielos. Dichosos los que lloran, porque ellos serán consolados. Dichosos los mansos, porque ellos heredarán la tierra. Dichosos los misericordiosos, porque ellos alcanzarán misericordia."
+      "ref": "Jn 6,51-58",
+      "title": "El pan de vida",
+      "text": "Jesús dijo: «Yo soy el pan vivo que ha bajado del cielo; el que coma de este pan vivirá para siempre. El que come mi carne y bebe mi sangre tiene vida eterna, y yo lo resucitaré en el último día. Mi carne es verdadera comida y mi sangre verdadera bebida.»"
     },
     "psalm": {
-      "ref": "Sal 62",
-      "antiphon": "Mi alma está sedienta de ti, Señor.",
-      "text": "Oh Dios, tú eres mi Dios, por ti madrugo,\nmi alma está sedienta de ti."
+      "ref": "Sal 33",
+      "antiphon": "Gustad y ved qué bueno es el Señor.",
+      "text": "Bendigo al Señor en todo momento,\nsu alabanza está siempre en mi boca."
     },
-    "sunday": "2026-12-26T23:00:00.000Z"
+    "sunday": "2027-01-02T23:00:00.000Z"
   },
   "weekOrder": [
     "1783274652807",
@@ -1381,5 +1392,13 @@
     "1784969804936",
     "1784969940140"
   ],
-  "concComunidad": ""
+  "concComunidad": "",
+  "recNotas": [
+    {
+      "id": "rn1798617197824",
+      "date": "2026-12-30",
+      "title": "Nota anterior",
+      "text": "Presentación de la Catequesis 2026 - 2027"
+    }
+  ]
 }
