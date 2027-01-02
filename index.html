@@ -443,10 +443,6 @@ select option{background:var(--g2)}
     </div>
   </div>
 
-  <!-- ACTUALIZAR DESDE GITHUB -->
-  <button id="homeSyncBtn" class="btn btn-full btn-sm" style="background:linear-gradient(135deg,#25d366,#128c3e);color:#fff;font-family:'Cinzel',serif;font-size:0.8rem;font-weight:700;margin-bottom:6px" onclick="fetchFromGitHub(true)">🔄 Pulsar para actualizar</button>
-  <div id="homeSyncStatus" style="font-size:0.72rem;text-align:center;margin-bottom:14px;color:var(--dim)"></div>
-
   <!-- 2. AVISOS IMPORTANTES -->
   <div class="yellow-card">
     <div class="yl">📌 Avisos Importantes
@@ -517,25 +513,22 @@ select option{background:var(--g2)}
   <!-- PREGUNTA VITAL IA -->
   <div style="background:linear-gradient(135deg,#0e1e30,#162840);border-radius:16px;padding:18px;margin-bottom:14px;border:2px solid rgba(100,160,255,0.3);box-shadow:0 0 20px rgba(100,160,255,0.1)">
     <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:10px">
-      <div style="font-family:'Cinzel',serif;font-size:0.82rem;letter-spacing:2px;color:#88bbff;text-transform:uppercase">💡 Pregunta Vital para el Grupo</div>
+      <div style="font-family:'Cinzel',serif;font-size:0.82rem;letter-spacing:2px;color:#88bbff;text-transform:uppercase">💡 Preguntas para el Grupo</div>
       <div>
         <button id="speak-pregunta" onclick="speakPreguntaVital()" title="Escuchar"
           style="background:none;border:none;color:#88bbff;font-size:1.05rem;cursor:pointer;padding:2px 6px">🔊</button>
-        <button id="btnEditarPregunta" onclick="editarPreguntaVital()" title="Editar pregunta"
+        <button id="btnEditarPregunta" onclick="editarPreguntaVital()" title="Editar preguntas"
           style="background:none;border:none;color:#88bbff;font-size:1rem;cursor:pointer;padding:2px 6px">✏️</button>
       </div>
     </div>
     <div id="preguntaVitalResult" style="font-family:'Lora',serif;font-style:italic;font-size:1.2rem;line-height:1.85;color:rgba(255,255,255,0.88);min-height:40px;margin-bottom:14px">
-      <span style="color:rgba(255,255,255,0.3)">La IA generará una pregunta para compartir en grupo basada en las lecturas...</span>
+      <span style="color:rgba(255,255,255,0.3)">Pulsa ✏️ para escribir las preguntas del grupo...</span>
     </div>
-    <textarea id="preguntaVitalEdit" rows="3" style="display:none;width:100%;resize:vertical;font-family:'Lora',serif;font-style:italic;font-size:1.05rem;margin-bottom:10px;background:rgba(255,255,255,0.06);border:1px solid rgba(100,160,255,0.4);border-radius:8px;color:#fff;padding:10px"></textarea>
+    <textarea id="preguntaVitalEdit" rows="5" style="display:none;width:100%;resize:vertical;font-family:'Lora',serif;font-style:italic;font-size:1.05rem;margin-bottom:10px;background:rgba(255,255,255,0.06);border:1px solid rgba(100,160,255,0.4);border-radius:8px;color:#fff;padding:10px"></textarea>
     <div id="preguntaVitalEditBtns" style="display:none;gap:10px;margin-bottom:10px">
       <button class="btn btn-full btn-sm" style="background:linear-gradient(135deg,#1a3a6a,#0e2040);border:1px solid rgba(100,160,255,0.45);color:#fff;font-family:'Cinzel',serif;font-size:0.78rem" onclick="guardarPreguntaVital()">✓ Guardar</button>
       <button class="btn btn-outline btn-sm btn-full" onclick="cancelarEdicionPreguntaVital()">Cancelar</button>
     </div>
-    <button class="btn btn-full btn-sm" id="btnPregunta"
-      style="background:linear-gradient(135deg,#1a3a6a,#0e2040);border:1px solid rgba(100,160,255,0.45);color:#fff;font-family:'Cinzel',serif;font-size:0.82rem"
-      onclick="generarPreguntaVital()">✨ Generar Pregunta Vital</button>
   </div>
 
   <!-- 5. PARTICIPACIÓN -->
@@ -608,6 +601,10 @@ select option{background:var(--g2)}
     </div>
   </div>
   <!-- ORACIÓN ESPÍRITU SANTO — colapsable -->
+  <!-- ACTUALIZAR DESDE GITHUB -->
+  <button id="homeSyncBtn" class="btn btn-full btn-sm" style="background:linear-gradient(135deg,#25d366,#128c3e);color:#fff;font-family:'Cinzel',serif;font-size:0.8rem;font-weight:700;margin-bottom:6px" onclick="fetchFromGitHub(true)">🔄 Pulsar para actualizar</button>
+  <div id="homeSyncStatus" style="font-size:0.72rem;text-align:center;margin-bottom:14px;color:var(--dim)"></div>
+
   <div style="margin-bottom:14px">
     <button onclick="toggleHS(this)"
       style="width:100%;background:rgba(255,255,255,0.04);border:1px solid rgba(74,170,104,0.2);border-radius:12px;padding:12px 18px;color:var(--gl);font-family:'Cinzel',serif;font-size:0.82rem;letter-spacing:2px;text-align:left;cursor:pointer;display:flex;align-items:center;justify-content:space-between">
@@ -2638,13 +2635,15 @@ function renderWeeklyMemoryHistory(){
 }
 
 // ═══ PREGUNTA VITAL IA ═══
+function preguntasEnRenglones(t){return String(t||'').replace(/\?[ \t]+/g,'?\n');}
 function renderPreguntaVital(){
   const el=document.getElementById('preguntaVitalResult');if(!el)return;
   if(S.preguntaVital){
     el.style.color='rgba(255,255,255,0.9)';
-    el.textContent=S.preguntaVital;
+    el.style.whiteSpace='pre-line';
+    el.textContent=preguntasEnRenglones(S.preguntaVital);
   } else {
-    el.innerHTML='<span style="color:rgba(255,255,255,0.3)">La IA generará una pregunta para compartir en grupo basada en las lecturas...</span>';
+    el.innerHTML='<span style="color:rgba(255,255,255,0.3)">Pulsa ✏️ para escribir las preguntas del grupo...</span>';
   }
 }
 
@@ -2652,12 +2651,10 @@ function editarPreguntaVital(){
   const result=document.getElementById('preguntaVitalResult');
   const edit=document.getElementById('preguntaVitalEdit');
   const btns=document.getElementById('preguntaVitalEditBtns');
-  const genBtn=document.getElementById('btnPregunta');
   edit.value=S.preguntaVital||'';
   result.style.display='none';
   edit.style.display='block';
   btns.style.display='flex';
-  genBtn.style.display='none';
   edit.focus();
 }
 function guardarPreguntaVital(){
@@ -2674,62 +2671,6 @@ function cerrarEdicionPreguntaVital(){
   document.getElementById('preguntaVitalResult').style.display='block';
   document.getElementById('preguntaVitalEdit').style.display='none';
   document.getElementById('preguntaVitalEditBtns').style.display='none';
-  document.getElementById('btnPregunta').style.display='block';
-}
-
-async function generarPreguntaVital(){
-  const r=S.readings||{};
-  const hayLecturas=r.primera?.text||r.segunda?.text||r.salmo?.text||r.evangelio?.text;
-  if(!hayLecturas){toast('Añade las lecturas primero');return;}
-
-  const btn=document.getElementById('btnPregunta');
-  const el=document.getElementById('preguntaVitalResult');
-  btn.textContent='✨ Generando...';btn.disabled=true;
-  el.innerHTML='<span style="color:rgba(255,255,255,0.35);font-style:normal;font-size:0.9rem">Pensando una buena pregunta...</span>';
-
-  const lecturas=[
-    r.primera?.text?`Primera Lectura (${r.primera.ref||''}):\n${r.primera.text}`:'',
-    r.segunda?.text?`Segunda Lectura (${r.segunda.ref||''}):\n${r.segunda.text}`:'',
-    r.salmo?.text?`Salmo (${r.salmo.ref||''}):\n${r.salmo.text}`:'',
-    r.evangelio?.text?`Evangelio (${r.evangelio.ref||''}):\n${r.evangelio.text}`:'',
-  ].filter(Boolean).join('\n\n');
-
-  const prompt=`Eres el animador espiritual del grupo de fe "${S.groupName||'Grupo de Oración'}".
-
-A partir de estas lecturas del domingo:
-
-${lecturas.substring(0,1500)}
-
-Formula UNA sola pregunta vital para la reflexión del grupo. La pregunta debe:
-- Conectar directamente el mensaje de las lecturas con la vida cotidiana real
-- Ser concreta y personal (que cada miembro pueda responderla desde su propia experiencia)
-- Ser accesible para personas mayores con lenguaje sencillo y cercano
-- Invitar a compartir desde el corazón, no solo desde la cabeza
-- Ser breve — una sola frase interrogativa, máximo dos líneas
-
-Responde SOLO con la pregunta, sin explicaciones, sin introducción, sin comillas.`;
-
-  try{
-    const response=await fetch('https://api.anthropic.com/v1/messages',{
-      method:'POST',headers:{'Content-Type':'application/json'},
-      body:JSON.stringify({model:'claude-sonnet-4-6',max_tokens:150,messages:[{role:'user',content:prompt}]})
-    });
-    const data=await response.json();
-    const pregunta=data.content?.[0]?.text?.trim()||'';
-    if(pregunta){
-      S.preguntaVital=pregunta;save();
-      el.style.color='rgba(255,255,255,0.9)';
-      el.textContent=pregunta;
-      toast('Pregunta generada ✨');
-    } else {
-      toast('No se pudo generar la pregunta');
-      renderPreguntaVital();
-    }
-  }catch(e){
-    toast('Error de conexión');
-    renderPreguntaVital();
-  }
-  btn.textContent='✨ Generar Pregunta Vital';btn.disabled=false;
 }
 
 // ═══ NUEVA SEMANA ═══
@@ -3379,7 +3320,7 @@ function generatePDF(){
 
   ${S.preguntaVital?`<div class="section" style="background:#0e1e38;border:2px solid #4488cc;color:#fff">
     <div class="section-title" style="color:#88bbff;border-color:rgba(100,160,255,0.3)">💡 Pregunta Vital del Grupo</div>
-    <div style="font-size:1.1rem;font-style:italic;line-height:1.8;color:#ddeeff">${S.preguntaVital.replace(/</g,'&lt;')}</div>
+    <div style="font-size:1.1rem;font-style:italic;line-height:1.8;color:#ddeeff;white-space:pre-line">${preguntasEnRenglones(S.preguntaVital).replace(/</g,'&lt;')}</div>
   </div>`:''}
 
   ${emHTML?`<div class="section" style="background:#f5fbf5;border:1px solid #c0d8c0">
@@ -3464,7 +3405,7 @@ function generateWordResumen(){
     ${r.evangelio.ref?`<p style="font-size:10pt;font-weight:bold;color:#2d7a45">— ${r.evangelio.ref.replace(/</g,'&lt;')}</p>`:''}`:''}
 
   ${S.preguntaVital?`<div class="section-title" style="color:#0e1e38">💡 Pregunta Vital del Grupo</div>
-    <p style="font-style:italic">${S.preguntaVital.replace(/</g,'&lt;')}</p>`:''}
+    <p style="font-style:italic">${preguntasEnRenglones(S.preguntaVital).replace(/</g,'&lt;').replace(/\n/g,'<br>')}</p>`:''}
 
   <div class="section-title" style="color:#1a4a28">😊 Estado de Ánimo del Grupo</div>
   <p>${emHTML}</p>
